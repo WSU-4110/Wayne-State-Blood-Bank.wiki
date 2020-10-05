@@ -23,3 +23,9 @@ Nothing much.
 - No obstacles at this time
 
 **Kyle-**
+_What did I do?_
+* The design of the home page is pretty much finished
+* The login page as well
+
+_What I plan to do next?_
+* Write an error/alert for when a user enters an invalid username/password
