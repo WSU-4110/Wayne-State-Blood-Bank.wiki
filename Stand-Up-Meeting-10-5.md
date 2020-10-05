@@ -18,5 +18,8 @@ Nothing much.
 **Khang-**
 
 **Lloyd-**
+- Got SMTP working and sending mail via command line
+- Will be getting mail sent via Javamail api next
+- No obstacles at this time
 
 **Kyle-**
