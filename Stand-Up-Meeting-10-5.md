@@ -1,11 +1,19 @@
-1st Stand Up Meeting
+1st Stand-Up Meeting - October 5
 
-Jacob-
+**Jacob-**
 
-Tia-
+**Tia-**
+_What did I do?_
+* tables necessary for the registration function
+* outline for the form in HTML
+* class required for registration
+_What I plan to do next?_
+* Work on functions needed for registration
+* backend validation
+_Obstacles?_
 
-Khang-
+**Khang-**
 
-Lloyd-
+**Lloyd-**
 
-Kyle-
+**Kyle-**
