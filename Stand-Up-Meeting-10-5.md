@@ -1,6 +1,19 @@
 1st Stand-Up Meeting - October 5
 
 **Jacob-**
+_What did I do?_
+* Created the login system 
+* Created methods to create, delete and update an account
+* Created method to add verification token 
+* Created endpoint to verify a user
+* Wrote unit tests for the login
+
+_What I plan to do_
+* Finish writing unit tests for the verification tokens 
+* Work on UML assignment with group on Thursday 
+
+_Obstacles_
+* No foreseeable obstacles
 
 **Tia-**
 _What did I do?_
