@@ -29,6 +29,9 @@ _Obstacles?_
 Nothing much.
 
 **Khang-**
+-Created the registration form with inputs for user
+-Waiting for backend to connect form to database
+-No obstacles as of now
 
 **Lloyd-**
 - Got SMTP working and sending mail via command line
