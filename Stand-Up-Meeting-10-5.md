@@ -34,8 +34,13 @@ Nothing much.
 - No obstacles as of now
 
 **Lloyd-**
+_What did I do?_
 - Got SMTP working and sending mail via command line
+
+_What I plan to do next?_
 - Will be getting mail sent via Javamail api next
+
+_Obstacles?_
 - No obstacles at this time
 
 **Kyle-**
