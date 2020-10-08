@@ -10,5 +10,15 @@ obstacles?
 
 Jacob
 Tia
-Lloyd
+**Lloyd-**
+_What did I do?_
+* Register Red Cross Warriors Gmail account
+* Got Java sending HTML emails with hyperlink
+
+_What I plan to do next?_
+* Create email package with html template file and callable email class that accepts string argument (the link address) and sends it.
+
+_Obstacles?_
+* No obstacles at this time
+
 Khang
