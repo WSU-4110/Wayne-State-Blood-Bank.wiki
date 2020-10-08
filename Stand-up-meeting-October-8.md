@@ -9,6 +9,18 @@ obstacles?
 * Work on the access denied page to make it look nicer
 
 Jacob
+_What did I do?_
+* Finished unit tests for verification tokens
+* Assisted team members with setting up the project on their machine and doing a walkthrough and explanation of the existing code. 
+
+_What I plan to do next?_
+* Finish UML diagram project for this project
+* Assist team members with integrating the login system with their task
+
+_Obstacles?_
+* No obstacles. 
+
+
 Tia
 **Lloyd-**
 _What did I do?_
