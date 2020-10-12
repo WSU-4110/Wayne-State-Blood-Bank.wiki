@@ -34,3 +34,11 @@ _Obstacles?_
 * No obstacles at this time
 
 Khang
+_What did I do?_
+* Need to finish setting up program to work correctly.
+
+_What I plan to do next?_
+* Set up a time with Jacob to finish setting up.
+
+_Obstacles?_
+* Form is made already, what other specs do I need to make for form?
