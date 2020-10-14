@@ -25,3 +25,14 @@ _What I plan to do?_
 _Obstacles_
 - No obstacles 
 
+### Kyle
+_What did I do?_
+- Most of the homepage and login done.
+
+_What I plan to do?_
+- finish up the homepage and login more specifically the javascript.
+- Work with team to merge all remaining features together for sprint 1 
+- Work with team to make a plan for presenting features completed in sprint 1 
+
+_Obstacles_
+- No obstacles 
