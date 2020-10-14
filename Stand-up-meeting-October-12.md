@@ -5,8 +5,13 @@ Obstacles?
 
 ### Lloyd
 What did you do?
+Wrote classes for sending emails, message requests, and html templates for verification emails and match notifications.
+
 What do u plan on doing next?
+Add code in RegistrationControllerService to call the send_email controller constructor with the new users email address and a tokenized verification link and call the method to actually send the mail.
+
 Obstacles?
+None at this time
 
 ### Jacob
 _What did I do?_
