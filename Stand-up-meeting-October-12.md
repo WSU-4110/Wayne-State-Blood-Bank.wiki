@@ -1,7 +1,12 @@
 ### Tia
 What did you do?
+I did functions for backend validation, I tested the backend code and made sure the user details are being stored in the database correctly.
+
 What do u plan on doing next?
+Merging the backend with the front end
+
 Obstacles?
+The error messages weren't printing out properly so I had to use a different function.
 
 ### Lloyd
 What did you do?
