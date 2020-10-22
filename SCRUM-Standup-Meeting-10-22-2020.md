@@ -16,5 +16,16 @@ _Obstacles?_
 ## Kyle 
 
 ## Lloyd 
+_What did I do?_ 
+- Fixed coding convention irregularities in emailservice package 
+- Added unit test for Request class
+
+_What I plan to do_? 
+- Add method to SendMail class for "contact us" email
+- Fix unit test for SendMail class
+- Learn java multithreading
+
+_Obstacles?_
+- No obstacles 
 
 ## Khang 
