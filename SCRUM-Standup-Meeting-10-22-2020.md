@@ -13,6 +13,16 @@ _Obstacles?_
 
 ## Tia
 
+_What did I do?_ 
+- Completed sprint retrospective and planning meeting
+- Got assigned a task
+
+_What I plan to do_? 
+- Start coding for the feature
+
+_Obstacles?_
+- No obstacles 
+
 ## Kyle 
 
 ## Lloyd 
