@@ -24,6 +24,17 @@ _Obstacles?_
 - No obstacles 
 
 ## Kyle 
+_What did I do?_ 
+- Completed sprint retrospective and planning meeting
+- Wrote down a roadmap to do sprint 2
+
+_What I plan to do_? 
+- Finish the architecture assignment 
+- implement the front end part of the logout feature
+- work on contact us page: includes social media and email us
+
+_Obstacles?_
+- No obstacles
 
 ## Lloyd 
 _What did I do?_ 
