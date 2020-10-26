@@ -1,6 +1,19 @@
 Meeting on 10/20/2020
 ## Tia
 - Request Blood Donors Backend
+  * Collect all inputs from the front end in JSON format and convert to **requestBlood** objects. 
+  * Then do the backend validation.
+  * Information collected includes:
+     - Validate the name of the requestor
+     - Validate blood type
+     - Hospital name
+     - Hospital address
+            - Street, City, Postal code
+     - Validate the Phone number of the requestor
+  * Write queries to create a view of blood donors with the matching blood that takes in the blood requested by the user.
+  * Store the results in a list and send it to Lloyd's code. That result will contain the Wayne email id of the users with matching blood. Lloyd needs to 
+    send emails to those people.
+
 ## Lloyd 
 - Notify the Matching Donors Backend
 ## Jacob 
