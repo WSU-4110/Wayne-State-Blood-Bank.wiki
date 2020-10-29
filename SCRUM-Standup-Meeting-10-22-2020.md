@@ -50,3 +50,11 @@ _Obstacles?_
 - No obstacles 
 
 ## Khang 
+_What did I do?_ 
+-Finishing assignment 4
+
+_What I plan to do_? 
+-Code for edit profile 
+
+_Obstacles?_
+- Going to need help with displaying info from database
