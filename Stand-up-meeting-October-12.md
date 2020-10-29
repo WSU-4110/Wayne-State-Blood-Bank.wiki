@@ -41,3 +41,14 @@ _What I plan to do?_
 
 _Obstacles_
 - No obstacles 
+
+### Khang
+_What did I do?_
+- Registration page, mostly done.
+
+_What I plan to do?_
+- Finish registration and figuring out JSON data
+- Merge all remaining features together for sprint 1 
+- Work with team for presentation 2
+_Obstacles_
+- No obstacles 
