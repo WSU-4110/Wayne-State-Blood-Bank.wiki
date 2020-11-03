@@ -3,7 +3,15 @@
 I was not able to accomplish my goals for the project this time because of my interviews for internships! But I have talked with the team and the Professor, and we found a solution to it. I finished my part of the assignment last week.
 I plan on finishing up the request blood feature and finish reviewing the code.
 
-## Klye
+## Kyle
+_What did I do?_ 
+- Reviewed lloyds pull request 
+- Finished up the main part of my sprint two goals
+- created a pull request to merge my branch with master
+
+_What I plan to do?_
+- Wait for pull request reviews
+- Prepare for presentation on Thursday
 ## Lloyd
 
 ## Jacob
