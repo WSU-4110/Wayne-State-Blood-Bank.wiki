@@ -12,7 +12,21 @@ _What did I do?_
 _What I plan to do?_
 - Wait for pull request reviews
 - Prepare for presentation on Thursday
+
+
 ## Lloyd
+_What did I do?_
+- added multithreading for sending mail
+- completed email_service package rewrite
+- made a pull request
+
+_What will I do?_
+- add code to actually send the match notification emails
+- code reviews
+
+_Obstacles?_
+- Awaiting Blood request Controller and service classes to be created.
+
 
 ## Jacob
 _What did I do?_ 
