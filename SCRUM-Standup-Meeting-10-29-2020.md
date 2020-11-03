@@ -17,14 +17,16 @@ _Obstacles?_
 - No obstacles 
 
 ## Lloyd
-_What did I do?
--Learned multithreading
--made Sendmail Class an abstract and broke types of emails we send into their own subclasses
-_What will I do? 
--Complete mail functions
--make emails send in separate thread 
-_Obstacles?
--No obstacles at this time
+_What did I do?_
+- Learned multithreading
+- made Sendmail Class an abstract and broke types of emails we send into their own subclasses
+
+_What will I do?_
+- Complete mail functions
+- make emails send in separate thread 
+
+_Obstacles?_
+- No obstacles at this time
 
 ## Khang
 
