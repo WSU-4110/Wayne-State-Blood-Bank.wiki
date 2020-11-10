@@ -1,0 +1,21 @@
+What did we do well?
+1. Presentation went well.
+2. Code reviews were done.
+3. We started doing bugs
+4. we did more unit test
+5. Good team coordination when Tia didn't finish up her work. 
+
+what should have been done well?
+1. Code reviews were done late
+2. Bugs increased
+3. a lot of changes were made to fix the bugs
+
+Solutions
+1. Start the code review early
+2. solve the bugs as we go
+3. rather than last-minute changes, make the changes early.
+
+future suggestion
+1. finish the coding on Monday 
+2. Tuesdays to merge
+3. finish review within 24 hrs pull request is made.
