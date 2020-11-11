@@ -18,5 +18,5 @@ Solutions
 
 future suggestion
 1. Everyone should have their part done no later than the Monday of the week of the presentation and submit a pull request 
-2. Tuesdays to merge
+2. Plan on using the Tuesday of the week of the presentation to finish any remaining pull requests and merge those features into master. 
 3. finish review within 24 hrs pull request is made.
