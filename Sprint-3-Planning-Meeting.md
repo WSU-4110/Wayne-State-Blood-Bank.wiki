@@ -9,14 +9,17 @@ Meeting on 11/10/2020
 - Create both the frontend and backend for delete users by admin feature. 
 
 ## Jacob 
-- Create the add blood drive backend feature
+- Work on the campus blood drive feed backend tasks 
+  - Delete Campus Blood Drive as Admin Backend Feature (see github issue for details)
+  - Create Campus Blood Drive Backend Task (see github issue for details) 
+  - Campus Blood Drive Feed Backend Task (see github issue for details)
 - Create the update news and events backend features
-- Create the campus blood drive search backend feature. 
 
 ## Kyle
 - Create the frontend for the add blood drive feature
+- Create the frontend for the deleting a blood drive as an admin
 - Create the frontend for the update news and events feature
-- Create the frontend for the blood drive search feature
+- Create the frontend for the blood drive feed feature
 
 ## Khang
 - Finish the frontend feature of request blood donors
