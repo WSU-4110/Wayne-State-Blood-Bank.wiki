@@ -13,7 +13,10 @@ Meeting on 11/10/2020
   - Delete Campus Blood Drive as Admin Backend Feature (see github issue for details)
   - Create Campus Blood Drive Backend Task (see github issue for details) 
   - Campus Blood Drive Feed Backend Task (see github issue for details)
-- Create the update news and events backend features
+- Create the update news and events backend tasks
+  - Delete news and events backend task (see github issue for details)
+  - Create news and events backend task ( see github issue for details)
+  - News and events backend task ( see github issue for details)
 
 ## Kyle
 - Create the frontend for the add blood drive feature
