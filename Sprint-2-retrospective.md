@@ -3,7 +3,7 @@ What did we do well?
 2. Code reviews were done.
 3. We started doing bugs
 4. we did more unit test
-5. Good team coordination when Tia didn't finish up her work. 
+5. Good team coordination when preparing for the presentation.
 
 what we didn't do so well on?
 1. Code reviews were done late
