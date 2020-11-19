@@ -51,3 +51,6 @@ _What I plan to do?_
 
 _Obstacles?_
 - None 
+
+## Khang
+- Was not present during the meeting. 
