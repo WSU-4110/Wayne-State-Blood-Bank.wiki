@@ -17,7 +17,7 @@ _What did I do?_
 - Reviewed Kyle's pull requests
 - Finished the assignment 6 unit testing assignment 
 - Helped Tia fix a bug in her code
-
+- Fixed blood drive feed bug
 _What am I planning to do next?_
 
 - Finish the project documentation
