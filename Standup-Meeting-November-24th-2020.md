@@ -26,15 +26,15 @@ _obstacles?_
 
 ## Lloyd
 _What did I do?_
-
+Finished functional part of delete user by admin front end. HTML still plain.
 
 
 _What am I planning to do next?_
-
+Delete user by admin unit tests.
 
 
 _obstacles?_
-
+Understanding how to unit test the rest functions.
 
 
 ## Khang
