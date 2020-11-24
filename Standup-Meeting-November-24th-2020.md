@@ -1,11 +1,15 @@
 ## Tia
 _What did I do?_
 
+finished the backend view request feature.
+
 _What am I planning to do next?_
+
+needs to finish off the front end of the request blood and view requests features
 
 _obstacles?_
 
-
+none, just need to learn how to do the front end more prettier
 
 ## Jacob
 _What did I do?_
