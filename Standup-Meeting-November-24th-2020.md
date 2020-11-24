@@ -10,12 +10,19 @@ _obstacles?_
 ## Jacob
 _What did I do?_
 
+- Reviewed Kyle's pull requests
+- Finished the assignment 6 unit testing assignment 
+- Helped Tia fix a bug in her code
 
 _What am I planning to do next?_
 
+- Finish the project documentation
+- Create build script for continuous integration (assignment 7) 
+- Help team members finish up their parts of the project
+- Prepare for the presentation
 
 _obstacles?_
-
+- No obstacles
 
 ## Lloyd
 _What did I do?_
