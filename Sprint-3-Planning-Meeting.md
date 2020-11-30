@@ -2,8 +2,8 @@ Meeting on 11/10/2020
 
 ## Tia 
 - Finish the request blood donors feature 
-- Write the requirements of the ____ feature 
-- Create the frontend and backend for the ___ feature. 
+- Write the requirements of the view requests feature 
+- Create the frontend and backend for the view requests feature. 
 
 ## Lloyd
 - Create both the frontend and backend for delete users by admin feature. 
